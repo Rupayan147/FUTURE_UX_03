@@ -1,4 +1,5 @@
 # AgencyFlow: B2B CRM & Client Management Dashboard
+*CIN ID: FIT/JAN26/UX1326*
 > **Task 3: Future Interns UI/UX Design Internship**
 
 **AgencyFlow** is a high-fidelity B2B SaaS platform designed to streamline lead management and client success for small agencies. It transforms scattered data into a centralized command center for better decision-making.
